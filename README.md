@@ -54,6 +54,7 @@ Photo libraries built specifically for artists.
 3D figure manipulation for hard to find angles.
 
 - [DesignDoll](https://terawell.net) : poseable 3D mannequins with rotatable cameras, ideal for unusual angles.
+- [Grab3D 3D Pose Maker](https://grab3d.com/tools/3d-pose-maker/) : browser based 3D poser with 59 rigged characters and 18 ready poses, every joint adjustable, exports PNG references, GLB or STL. Free, no account.
 - [Magic Poser](https://magicposer.com) : mobile 3D pose tool with props and lighting. Freemium.
 - [Daz Studio](https://www.daz3d.com/daz_studio) : pro grade 3D figure software with photorealistic rendering. Free with paid asset packs.
 - [Poser](https://www.posersoftware.com) : long running 3D character software. Paid.
