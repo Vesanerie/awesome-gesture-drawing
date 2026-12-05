@@ -30,6 +30,7 @@ Maintained by [Valentin Mardoukhaev](https://gesturo.fr), creator of [Gesturo](h
 
 Native, web and mobile apps to run timed gesture sessions with a curated photo catalog.
 
+- [DynamicPoses.art](https://dynamicposes.art/) : free browser-based gesture drawing timer with a fixed library of AI-generated action, foreshortening and drapery references. No account needed for practice.
 - [Gesturo](https://gesturo.fr) : modern native app for macOS, Windows, iOS and Android. 1,900+ photos of real models, precise timer 30s to 10min, animation and cinema modes, streak system, Discord community. Freemium.
 - [Line of Action](https://line-of-action.com) : the classic web tool for figure, animal, hands and faces studies. Free, web only.
 - [QuickPoses](https://www.quickposes.com) : minimalist web timer with curated photo packs. Free with optional Pro tier.
